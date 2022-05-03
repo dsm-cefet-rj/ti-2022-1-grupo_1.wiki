@@ -9,3 +9,15 @@ Primeiro o cliente vê o catálogo e verifica se o tênis que ele deseja está d
 
 # Entidade: 
 Tênis, Carrinho de compra, Chat, Pagamento. 
+
+# Casos de Uso:
+* Manutenção do Tênis (4 casos de uso Creat, Read, Update, Delete);
+* Manutenção de Carrinho de compra (4 casos de uso Creat, Read, Update, Delete);
+* Manutenção do Chat (4 casos de uso Creat, Read, Update, Delete);
+* Manutenção da Compra (4 casos de uso Creat, Read, Update, Delete);
+
+# Telas a projetar em HTML:
+* Pagina com os tenis
+* Pagina no carrinho de compras
+* Chat
+* Pagina para o pagamento
