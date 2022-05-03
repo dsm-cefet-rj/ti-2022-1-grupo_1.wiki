@@ -8,4 +8,4 @@ O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis nã
 Primeiro o cliente vê o catálogo e verifica se o tênis que ele deseja está disponível no momento, se o tênis está disponível, o cliente seleciona o tênis e verifica se o tamanho desejado está disponível, caso esteja e o cliente deseja realmente comprar, o item é adicionado no carrinho, o cliente tem a opção de ir para o carrinho ou continuar comprando, caso ele queira continuar comprando volta para o catalogo, caso queira ir para o carrinho, o cliente visualiza seus itens selecionados e finaliza a compra, fazendo o seu login/cadastro, colocando suas informações como endereço, e por final a forma de pagamento que o usuário escolher. Caso algo dê errado com o produto, o próprio site tem um chat para o atendimento do cliente, onde ele pode entrar em contato para relatar o problema.
 
 # Entidade: 
-Tênis, Usuário, Chat, Pagamento. 
+Tênis, Carrinho de compra, Chat, Pagamento. 
