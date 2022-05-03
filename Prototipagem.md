@@ -17,7 +17,7 @@ Tênis, Carrinho de compra, Chat, Pagamento.
 * Manutenção da Compra (4 casos de uso Creat, Read, Update, Delete);
 
 # Telas a projetar em HTML:
-* Pagina com os tenis
+* Pagina com o catálogo 
 * Pagina no carrinho de compras
 * Chat
 * Pagina para o pagamento
