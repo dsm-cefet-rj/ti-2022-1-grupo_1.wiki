@@ -24,7 +24,8 @@ Indíce benefício/custo: 1,25
 
 # Benefícios:
 
- Site direcionado para um tipo de produto, chat de atendimento para dúvidas e possíveis problemas com o produto, framework de ponta e atualizado para desenvolvimento do projeto, utilização de carrinho de compras para facilitar a compra de mais de um produto, múltiplas formas de pagamento atribuídas.
+Direto: Site direcionado para um tipo de produto, chat de atendimento para dúvidas e possíveis problemas com o produto, framework de ponta e atualizado para desenvolvimento do projeto, utilização de carrinho de compras para facilitar a compra de mais de um produto, múltiplas formas de pagamento atribuídas.
+Indireto: Geração de empregos
 
 # Riscos: 
 
