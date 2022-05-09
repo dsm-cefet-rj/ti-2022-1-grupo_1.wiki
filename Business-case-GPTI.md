@@ -13,19 +13,40 @@ O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis nã
 # Custos: 
 
 
+100,00R$ custo matéria prima/tênis + mão de obra
+
 Investimento inicial: 64.000R$
 
-Custo mensal: 40.000R$
+Estoque inicial: 260 tênis
 
-Receita mensal: 44.000R$
+CAC = 77,70R$
 
-Valor presente líquido: 103.054,246R$
+Clientes iniciais: 15
+
+Renovação do primeiro estoque após 6 meses
+
+Média de compra de tênis por ano: 2,5
+
+VP DESPESA = 550.000
+VP RECEITA = 1.260.000
+VPL = 864.000 - 550.000 = 314.000R$ na formula = 288.919,00R$
 
 
+Total de clientes em 24 meses 547
+
+Ticket médio: 200R$ por tênis
+
+300R$ por venda de tênis
+
+Custo mensal: 40.000R$ com estoque.
+
+Custo mensal fixo: 20.000R$
+
+Receita mensal: 36.000R$
 
 Período de retorno: 6 meses
 
-Índice benefício/custo: 1,10
+Índice benefício/custo: 1,57
 
 
 
