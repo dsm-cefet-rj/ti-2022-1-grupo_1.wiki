@@ -34,9 +34,8 @@ VPL = 864.000 - 550.000 = 314.000R$ na formula = 288.919,00R$
 
 Total de clientes em 24 meses 547
 
-Ticket médio: 200R$ por tênis
+Ticket médio: 300R$ por tênis
 
-300R$ por venda de tênis
 
 Custo mensal: 40.000R$ com estoque.
 
