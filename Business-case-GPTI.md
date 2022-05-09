@@ -13,7 +13,7 @@ O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis nã
 # Custos: 
 
 
-Investimento inicial: 24.000R$
+Investimento inicial: 64.000R$
 
 Custo mensal: 40.000R$
 
