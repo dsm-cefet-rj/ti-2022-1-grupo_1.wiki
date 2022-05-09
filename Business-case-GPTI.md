@@ -10,8 +10,16 @@ O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis nã
 
 # Recomendação de solução:
 
-# Custos: 
+# Custos: Valor presente líquido: 165.622,897366
 
-# Benefícios:
 
-# Riscos:
+
+Período de retorno: 6 meses
+
+
+
+Indíce benefício/custo: 1,25
+
+# Benefícios: Site direcionado para um tipo de produto, chat de atendimento para dúvidas e possíveis problemas com o produto, framework de ponta e atualizado para desenvolvimento do projeto, utilização de carrinho de compras para facilitar a compra de mais de um produto, múltiplas formas de pagamento atribuídas.
+
+# Riscos:  Alta concorrência solidificada, bugs e erros de software por falta de testes e manutenção, falha de segurança agravada por conter manutenção de compra, custo pode ser maior por possíveis imprevistos, execução(atraso de cronograma), organizacional(formação da equipe pode ser alterada ao decorrer do projeto), não atender as expectativas do mercado, falta de credibilidade por ser nova nesse ramo
