@@ -17,4 +17,26 @@
 |          Criar Compra                  |         |          |       |    C   |
 |             Ler Compra                 |         |          |       |    R   |
 |            Atualizar Compra            |         |          |       |    U   |
-|         Deletar Compra                 |         |          |       |    D   |
+|         Cancelar Compra                |         |          |       |    D   |
+
+# Matriz Perfil x Funcionalidade
+
+|       Funcionalidade \ Entidade        | Usuário |   Admin   | 
+| :------------------------------------: | :-----: | :-------: | 
+|            Criar Tênis                 |         |     x     |      
+|            Ler Tênis                   |    x    |     x     |     
+|         Atualizar Tênis                |         |     x     |       
+|           Deletar Tênis                |         |     x     |    
+|       Criar Tênis no carrinho          |    x    |           |       
+|           Ler Tênis no carrinho        |    x    |           |       
+|      Atualizar Tênis no carrinho       |    x    |           |       
+|   Excluir Tênis do carrinho            |    x    |           |       
+|               Criar Chat               |    x    |           |   
+|              Ler Chat                  |    x    |           |   
+|              Atualizar Chat            |         |           |   
+|              Deletar Chat              |    x    |           |   
+|          Criar Compra                  |    x    |           |       
+|             Ler Compra                 |    x    |           |       
+|            Atualizar Compra            |    x    |           |          
+|         Deletar Compra                 |    x    |           |   
+|         Cancelar Compra                |    x    |           |       
