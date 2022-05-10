@@ -19,6 +19,7 @@
 |            Atualizar Compra            |         |          |       |    U   |
 |         Cancelar Compra                |         |          |       |    D   |
 
+
 # Matriz Perfil x Funcionalidade
 
 |       Funcionalidade \ Entidade        | Usuário |   Admin   | 
@@ -40,3 +41,6 @@
 |            Atualizar Compra            |    x    |           |          
 |         Deletar Compra                 |    x    |           |   
 |         Cancelar Compra                |    x    |           |       
+
+
+# Priorização dos Requisitos
