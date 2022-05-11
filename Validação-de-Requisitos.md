@@ -28,19 +28,19 @@
 |            Ler Tênis                   |    x    |     x     |     
 |         Atualizar Tênis                |         |     x     |       
 |           Deletar Tênis                |         |     x     |    
-|       Criar Tênis no carrinho          |    x    |           |       
-|           Ler Tênis no carrinho        |    x    |           |       
-|      Atualizar Tênis no carrinho       |    x    |           |       
-|   Excluir Tênis do carrinho            |    x    |           |       
-|               Criar Chat               |    x    |           |   
-|              Ler Chat                  |    x    |           |   
+|       Criar Tênis no carrinho          |    x    |     x     |       
+|           Ler Tênis no carrinho        |    x    |     x     |       
+|      Atualizar Tênis no carrinho       |    x    |     x     |       
+|   Excluir Tênis do carrinho            |    x    |     x     |       
+|               Criar Chat               |    x    |     x     |   
+|              Ler Chat                  |    x    |     x     |   
 |              Atualizar Chat            |         |           |   
-|              Deletar Chat              |    x    |           |   
-|          Criar Compra                  |    x    |           |       
-|             Ler Compra                 |    x    |           |       
-|            Atualizar Compra            |    x    |           |          
-|         Deletar Compra                 |    x    |           |   
-|         Cancelar Compra                |    x    |           |       
+|              Deletar Chat              |    x    |     x     |   
+|          Criar Compra                  |    x    |     x     |       
+|             Ler Compra                 |    x    |     x     |       
+|            Atualizar Compra            |    x    |     x     |          
+|         Deletar Compra                 |    x    |     x     |   
+|         Cancelar Compra                |    x    |     x     |       
 
 
 # Priorização dos Requisitos
