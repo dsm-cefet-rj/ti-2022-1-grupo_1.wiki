@@ -62,7 +62,8 @@
 16. Deletar Chat
 
 # Responsável por cada entidade
-Tênis: Larissa
-Carrinho de Compras: Daniel
-Finalizar Compra: Rodrigo
-Chat: Lucas
+* Tênis: Larissa
+* Carrinho de Compras: Daniel
+* Finalizar Compra: Rodrigo
+* Chat: Lucas
+
