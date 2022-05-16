@@ -10,6 +10,12 @@ O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis nã
 
 Utilizamos o valor de 5% em cada tênis, assim juntando essa porcentagem e aplicando ao payback.
 
+# Período de retorno
+Obtivemos retorno no 7º mês
+
+# Índice benefício/custo:
+Ao finalizar a projeção do fluxo de caixas, obtivemos um Índice Benefício-Custo de 11,83779332.
+
 # Benefícios:
 
 * Site direcionado para um tipo de produto
