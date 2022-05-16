@@ -34,7 +34,7 @@
 |   Excluir Tênis do carrinho            |    x    |     x     |       
 |               Criar Chat               |    x    |     x     |   
 |              Ler Chat                  |    x    |     x     |   
-|              Atualizar Chat            |         |           |   
+|              Atualizar Chat            |    x    |     x     |   
 |              Deletar Chat              |    x    |     x     |   
 |          Criar Compra                  |    x    |     x     |       
 |             Ler Compra                 |    x    |     x     |       
