@@ -6,7 +6,7 @@ O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis nã
 
 ## [Google ads](https://ads.google.com/intl/pt-BR_br/home/pricing/)
 
-##Ganho médio do site com uma determinada porcentagem em venda do cliente no site:
+## Ganho médio do site com uma determinada porcentagem em venda do cliente no site:
 
 Utilizamos o valor de 5% em cada tênis, assim juntando essa porcentagem e aplicando ao payback.
 
