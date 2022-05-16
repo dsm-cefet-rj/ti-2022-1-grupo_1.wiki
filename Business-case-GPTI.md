@@ -2,52 +2,13 @@
 
 O mercado de tênis vem crescendo cada vez mais no dia a dia. Hoje os tênis não são mais um sinônimo de práticas esportivas, e estão presentes em desfiles de moda, eventos formais, no street style e em escritórios. Visto que o mercado de tênis está se expandindo e sendo avaliado em 79 bilhões de dólares de 2020, e uma estimativa de 120 bilhões até 2026. A loja Walk Shoes tem como objetivo calçar nossos clientes com o melhor modelo e design que ele escolher para sair com estilo.
 
-# Declaração de problema ou necessidade:
+# [Fluxo de caixa e VPL](https://docs.google.com/spreadsheets/d/133KdvaBFH71m3hPLog8HeEOAYtPy0maniuNFeRcRB4k/edit#gid=0)
 
+## [Google ads](https://ads.google.com/intl/pt-BR_br/home/pricing/)
 
-# Opções de solução:
+##Ganho médio do site com uma determinada porcentagem em venda do cliente no site:
 
-
-# Recomendação de solução:
-
-# Custos: 
-
-
-100,00R$ custo matéria prima/tênis + mão de obra
-
-Investimento inicial: 64.000R$
-
-Estoque inicial: 260 tênis
-
-CAC = 77,70R$
-
-Clientes iniciais: 15
-
-Renovação do primeiro estoque após 6 meses
-
-Média de compra de tênis por ano: 2,5
-
-VP DESPESA = 550.000
-VP RECEITA = 1.260.000
-VPL = 864.000 - 550.000 = 314.000R$ na formula = 288.919,00R$
-
-
-Total de clientes em 24 meses 547
-
-Ticket médio: 300R$ por tênis
-
-
-Custo mensal: 40.000R$ com estoque.
-
-Custo mensal fixo: 20.000R$
-
-Receita mensal: 36.000R$
-
-Período de retorno: 6 meses
-
-Índice benefício/custo: 1,57
-
-
+Utilizamos o valor de 5% em cada tênis, assim juntando essa porcentagem e aplicando ao payback.
 
 # Benefícios:
 
