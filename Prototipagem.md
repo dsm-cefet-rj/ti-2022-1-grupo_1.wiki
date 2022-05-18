@@ -15,7 +15,7 @@ Tênis, Carrinho de compra, Chat, Pagamento e Favoritos.
 * Manutenção de Carrinho de compra (4 casos de uso Create, Read, Update, Delete);
 * Manutenção do Chat (4 casos de uso Create, Read, Update, Delete);
 * Manutenção da Compra (4 casos de uso Create, Read, Update, Delete);
-* Manutenção dos Favoritos (3 casos de uso Create, Read, Delete);
+* Manutenção dos Favoritos (2 casos de uso Update, Read);
 
 # Telas a projetar em HTML:
 * Pagina com o catálogo 
