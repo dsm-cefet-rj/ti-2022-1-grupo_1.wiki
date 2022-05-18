@@ -18,9 +18,11 @@
 |             Ler Compra                 |         |          |       |    R   |           |
 |            Atualizar Compra            |         |          |       |    U   |           |
 |         Cancelar Compra                |         |          |       |    D   |           |
-|   Adicionar Tênis aos Favoritos        |    R    |          |       |        |     U     |
-|        Ler Tênis nos Favoritos         |         |          |       |        |     R     |
-|     Excluir Tênis dos Favoritos        |         |          |       |        |     U     |
+|   Criar Lista de Favoritos             |         |          |       |        |     C     |
+|        Ler listas de  Favoritos        |         |          |       |        |     R     |
+|  Atualizar lista de Favoritos          |         |          |       |        |     U     |
+|     Excluir listas de Favoritos        |         |          |       |        |     D     |
+|   Adicionar tenis a lista de favoritos |         |          |       |        |     C     |
 
 
 # Matriz Perfil x Funcionalidade
