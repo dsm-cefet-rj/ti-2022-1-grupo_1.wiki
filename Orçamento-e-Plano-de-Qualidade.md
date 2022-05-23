@@ -21,5 +21,10 @@ Utilizamos 10% do orçamento para a reserva gerencial
 
 # Plano de Qualidade
 
-![Walkshoes](https://user-images.githubusercontent.com/77121121/169893491-6a341cee-6b64-4662-ac3b-c4a9e6b9c09f.png)
+## Processo de melhoria contínua
+Utilizamos como base o ciclo PDCA (Plan/Do/Check/Act)
+* Planejamento:
+* Execução:
+* Verificação:
+* Ação corretiva:
 
