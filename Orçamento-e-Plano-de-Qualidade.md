@@ -11,6 +11,8 @@
 
 * Tênis comprado de cliente que não vai ser vendido
 
+* Site ficar fora do ar por um período impactante (> 1 dia)
+
 Utilizamos 5% do orçamento para reserva de contingência
 
 ## Riscos desconhecidos (Reserva gerencial)
