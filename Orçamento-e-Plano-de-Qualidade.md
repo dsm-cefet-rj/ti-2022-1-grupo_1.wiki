@@ -1,5 +1,7 @@
 # Orçamento
 
+![image](https://user-images.githubusercontent.com/77121121/169891353-abef883c-444e-4921-880c-4cc77ef4c2d5.png)
+
 
 ## Riscos conhecidos (Reserva de contingência)
 
