@@ -41,4 +41,4 @@ Mais do que garantir que funcione, os testes também deverão checar se as metas
 * Plataforma de Comunicação (Microsoft Teams)
 * Software de Acompanhamento do Projeto (Project Libre)
 * Software de versionamento de código (Git)
-* Garantia de qualidade (Diagrama kanban)
+* Garantia de qualidade (Diagrama kanban) no Trello
