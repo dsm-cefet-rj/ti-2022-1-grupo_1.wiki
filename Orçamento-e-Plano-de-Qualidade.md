@@ -21,4 +21,4 @@ Utilizamos 10% do orçamento para a reserva gerencial
 
 # Plano de Qualidade
 
-![Walkshoes](https://user-images.githubusercontent.com/77121121/169893363-11620b03-9706-4416-a838-84bf06a96eb8.png)
+
