@@ -2,7 +2,7 @@
 
 [Planilha orçamento](https://docs.google.com/spreadsheets/d/133KdvaBFH71m3hPLog8HeEOAYtPy0maniuNFeRcRB4k/edit#gid=0)
 
-![image](https://user-images.githubusercontent.com/77121121/169895007-2a70b163-6c08-4149-af80-17c169e6b6da.png)
+![image](https://user-images.githubusercontent.com/77121121/169895405-729b8b72-c77c-4213-8553-ad362a0558b7.png)
 
 
 ## Riscos conhecidos (Reserva de contingência)
