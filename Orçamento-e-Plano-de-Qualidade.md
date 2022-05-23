@@ -26,7 +26,7 @@ Utilizamos 10% do orçamento para a reserva gerencial
 ## Padrões
 A fim de garantir a qualidade do produto, o projeto seguirá padrões como uso de boas práticas de programação – como comentários, indentação, nomenclatura autoexplicativa de variáveis, etc. – o que facilitará a manutenção dos códigos, bem como a compreensão do mesmo, além de reduzir as chances de ocorrência de erros.
 
-Durante o desenvolvimento do projeto, as entregas serão divididas em etapas e essas etapas serão subdivididas em tarefas, que deverão ser divididas em tarefas menores sempre que possível. Essas tarefas serão divididas entre os desenvolvedores para que as façam e as entreguem. Esse processo de delegação e entrega das tarefas será feito pela aba “Projects” do GitHub.
+Durante o desenvolvimento do projeto, as entregas serão divididas em etapas e essas etapas serão subdivididas em tarefas, que deverão ser divididas em tarefas menores sempre que possível. 
 
 ## Metas de qualidade
 Como o negócio em questão depende de ter clientes cadastrados no sistema, a meta de qualidade desse projeto é reduzir ao máximo a ocorrência de erros, que se traduzem em custos; Tanto custos internos, referentes ao recursos que deverão ser alocados para corrigir o erro quanto custos mais externos como a perda de clientes.
