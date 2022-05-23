@@ -32,7 +32,7 @@ Como o negócio em questão depende de ter clientes cadastrados no sistema, a me
 ## Testes 
 Trabalharemos com o nível de controle de qualidade em que examinaremos e corrigiremos o processo em caso de haver algum defeito em alguma entrega (garantia de qualidade). Para isto será usado o diagrama kanban para que possamos organizar e visualizar melhor informações acerca das possíveis causas de algum problema.
 
-Além disso uma bateria de testes em cada funcionalidade deverá ser realizada antes e depois de cada entrega. O objetivo é detectar possíveis falhas o mais cedo possível e garantir que a integridade do software seja mantida no decorrer de suas atualizações.
+Além disso uma bateria de testes em cada funcionalidade (funcionalidade da entrega em questão) deverá ser realizada antes de cada entrega (entregas semanais) e depois apresentar a funcionalidade total a cada etapa. O objetivo é detectar possíveis falhas o mais cedo possível e garantir que a integridade do software seja mantida no decorrer de suas atualizações.
 
 Mais do que garantir que funcione, os testes também deverão checar se as metas de qualidade estão sendo atingidas.
 
