@@ -1,0 +1,1 @@
+[tabela- escopo, tempo e custos](https://docs.google.com/spreadsheets/d/1S-jMmD6Dtr-0T6_2NpOXPHBWOgOCM6zO0FFO_rvQwoo/edit#gid=0)
