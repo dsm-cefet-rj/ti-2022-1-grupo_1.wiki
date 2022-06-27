@@ -13,6 +13,13 @@
 
 ## 27/06/2022
 
+![image](https://user-images.githubusercontent.com/74696760/176020889-3b44caef-5e35-47b9-940a-29669760a7cf.png)
+
+![image](https://user-images.githubusercontent.com/74696760/176020975-075ced48-164f-4629-aff2-d7fb242df1bb.png)
+
+![image](https://user-images.githubusercontent.com/74696760/176021061-e6f0f67f-01e1-458b-8f9b-962ff244e4f2.png)
+
+
 ### Report de Comunicações
 
 * 20/06 - enviada mensagem sobre a gasto semanal de horários 
