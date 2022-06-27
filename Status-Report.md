@@ -22,5 +22,8 @@
 
 ### Report de Qualidade
 
-Testes estão sendo feito pela equipe de desenvolvimento e de gerenciamento. Falta de funcionamento nas entidades.
-
+Testes estão sendo feito pela equipe de desenvolvimento e de gerenciamento. 
+Falta de funcionamento nas entidades.
+Funcionando favoritos e tênis, carrinho ainda com problema.
+Problema ainda com o Banco de dados.
+Comunicação estável entre as equipes.
