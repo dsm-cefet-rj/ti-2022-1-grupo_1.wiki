@@ -17,7 +17,7 @@
 
 ![image](https://user-images.githubusercontent.com/74696760/176020975-075ced48-164f-4629-aff2-d7fb242df1bb.png)
 
-![image](https://user-images.githubusercontent.com/74696760/176021061-e6f0f67f-01e1-458b-8f9b-962ff244e4f2.png)
+![image](https://user-images.githubusercontent.com/74696760/176021487-e67f3fe4-6530-42a4-bc64-23db99eeef4e.png)
 
 
 ### Report de Comunicações
