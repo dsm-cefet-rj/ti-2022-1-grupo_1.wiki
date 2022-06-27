@@ -15,7 +15,7 @@
 
 ### Report de Comunicações
 
-20/06 - enviada mensagem sobre a gasto semanal de horários
+20/06 - enviada mensagem sobre a gasto semanal de horários \n
 22/06 - Reunião grupo de PSW para realizar o merge das alterações do trabalho da semana
 27/06 - enviadas mensagens sobre, novamente os gastos de horários semanais e sobre o andamento com qualidade do trabalho
 27/06 - call realizada com um dos integrantes do grupo de PSW sobre assuntos da entrega
