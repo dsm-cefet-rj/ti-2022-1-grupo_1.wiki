@@ -37,3 +37,5 @@
 * Comunicação estável entre as equipes.
 
 ## 04/07/2022
+
+![image](https://user-images.githubusercontent.com/74696760/177215238-ad8ba3af-ef88-4733-a239-fee85ab2327a.png)
