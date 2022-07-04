@@ -35,3 +35,5 @@
 * Funcionando favoritos e tênis, carrinho ainda com problema.
 * Problema ainda com o Banco de dados.
 * Comunicação estável entre as equipes.
+
+## 04/07/2022
