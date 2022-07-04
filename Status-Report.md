@@ -41,6 +41,15 @@
 ![image](https://user-images.githubusercontent.com/74696760/177215238-ad8ba3af-ef88-4733-a239-fee85ab2327a.png)
 
 ### Report de Comunicações
-* 20/06 - enviada mensagem para preencher tabela de disponibilidade
+
+* 29/06 - enviada mensagem para preencher tabela de disponibilidade
 * 02/07 - um integrante de PSW preencheu a tabela
 * 04/07 - reunião para gravação do teste
+
+### Report de Qualidade
+
+* Testes estão sendo feito pela equipe de desenvolvimento e de gerenciamento. 
+* Concerto de bug nos favoritos.
+* Entidades funcionando.
+* Problema ainda com o Banco de dados.
+* Nada de autenticação feito ainda.
