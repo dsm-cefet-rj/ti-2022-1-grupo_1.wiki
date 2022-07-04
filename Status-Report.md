@@ -39,3 +39,8 @@
 ## 04/07/2022
 
 ![image](https://user-images.githubusercontent.com/74696760/177215238-ad8ba3af-ef88-4733-a239-fee85ab2327a.png)
+
+### Report de Comunicações
+* 20/06 - enviada mensagem para preencher tabela de disponibilidade
+* 02/07 - um integrante de PSW preencheu a tabela
+* 04/07 - reunião para gravação do teste
