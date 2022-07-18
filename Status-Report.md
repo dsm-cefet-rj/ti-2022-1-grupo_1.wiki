@@ -67,6 +67,9 @@
 
 ### Report de Qualidade
 
+![image](https://user-images.githubusercontent.com/77121121/179618062-de3c71b0-60db-4869-9cc1-b0a371fbab76.png)
+
+
 * Passou nos testes visuais da entidade favorito. 
 * Concerto de bug nos favoritos.
 * Entidades funcionando.
