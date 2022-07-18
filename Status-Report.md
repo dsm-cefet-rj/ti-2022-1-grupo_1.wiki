@@ -65,6 +65,9 @@
 * 18/07 - um integrante de PSW respondeu a mensagem
 * 18/07  as 17:30- reunião para gravação do status report da semana
 
+### Partes interessadas 
+[Partes interessadas](https://docs.google.com/spreadsheets/d/1WAiD4AbGK2ixOe5lH4Lgh3YaGdsfoa_OxCzVC0TAfsU/edit#gid=0)
+
 ### Report de Qualidade
 
 ![image](https://user-images.githubusercontent.com/77121121/179618062-de3c71b0-60db-4869-9cc1-b0a371fbab76.png)
