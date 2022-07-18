@@ -57,6 +57,7 @@
 ## 18/07/2022
 
 ![image](https://user-images.githubusercontent.com/77121121/179617630-c5b58b03-d2fb-41c1-a341-59a60691d5c5.png)
+![image](https://user-images.githubusercontent.com/77121121/179617955-4079143b-9d3b-40a7-a66f-13a5e03d4864.png)
 
 ### Report de Comunicações
 
