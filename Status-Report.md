@@ -53,3 +53,20 @@
 * Entidades funcionando.
 * Problema ainda com o Banco de dados.
 * Nada de autenticação feito ainda.
+
+## 18/07/2022
+
+
+### Report de Comunicações
+
+* 18/07 - enviada mensagem para reunião semanal
+* 18/07 - um integrante de PSW respondeu a mensagem
+* 18/07  as 17:30- reunião para gravação do status report da semana
+
+### Report de Qualidade
+
+* Passou nos testes visuais da entidade favorito. 
+* Concerto de bug nos favoritos.
+* Entidades funcionando.
+* Finalizar compra falta colocar qr code.
+* Usuário normal tem acesso a tudo.
