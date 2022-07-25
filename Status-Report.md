@@ -78,3 +78,7 @@
 * Entidades funcionando.
 * Finalizar compra falta colocar qr code.
 * Usuário normal tem acesso a tudo.
+
+## Lições aprendidas
+
+[Lições aprendidas](https://docs.google.com/spreadsheets/d/1tOSFSMO30vNkEvXVhX4meyWjls1yobBBqKmkra2LNHs/edit#gid=569146249)
